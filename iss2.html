@@ -1,53 +1,350 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- <link rel="stylesheet" href="styles.css"> -->
-  <title>Blog Section</title>
-</head>
-<style>
-    body {
 
-        font-family: 'Arial', sans-serif;
-        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy_88BI49aWZ5gqiQGr_j7ePImeaTk0vU11Q&usqp=CAU");
-        background-size: cover;
-        margin: 0;
-        padding: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 100vh;
-      }
-      
-      .blog-container {
-        display: flex;
-        justify-content: space-around;
-        flex-wrap: wrap;
-      }
-      
-      .blog {
-        border: 1px solid #ddd;
-        background-color: #fff;
-        padding: 20px;
-        width: 300px;
-        margin: 10px;
-        border-radius: 8px;
-        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        transition: transform 0.3s ease-in-out;
-      }
-      
-      .blog:hover {
-        transform: scale(1.05);
-      }
-      
-      h2 {
-        color: #333;
-      }
-      
-      p {
-        color: #666;
-      }
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Kavya Bhalodi</title>
+    <link rel="stylesheet" href="iss.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .blog-hero {
+            background: var(--gradient);
+            color: white;
+            text-align: center;
+            padding: var(--spacing-3xl) 0;
+            margin-top: 80px;
+        }
+        
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: var(--spacing-xl);
+            margin-top: var(--spacing-2xl);
+        }
+        
+        .blog-card {
+            background: var(--bg-color);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--border-color);
+        }
+        
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .blog-image {
+            height: 200px;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .blog-image i {
+            font-size: 3rem;
+            color: white;
+        }
+        
+        .blog-content {
+            padding: var(--spacing-xl);
+        }
+        
+        .blog-title {
+            font-size: var(--font-size-xl);
+            font-weight: 600;
+            margin-bottom: var(--spacing-md);
+            color: var(--text-color);
+        }
+        
+        .blog-meta {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+            color: var(--text-light);
+            font-size: var(--font-size-sm);
+        }
+        
+        .blog-excerpt {
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .blog-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .blog-tag {
+            background: var(--primary-color);
+            color: white;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: 12px;
+            font-size: var(--font-size-xs);
+            font-weight: 500;
+        }
+        
+        .read-more {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            transition: var(--transition);
+        }
+        
+        .read-more:hover {
+            color: var(--secondary-color);
+        }
+        
+        .back-to-portfolio {
+            position: fixed;
+            bottom: var(--spacing-xl);
+            right: var(--spacing-xl);
+            background: var(--gradient);
+            color: white;
+            padding: var(--spacing-md);
+            border-radius: 50%;
+            text-decoration: none;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+            z-index: 1000;
+        }
+        
+        .back-to-portfolio:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="brand-text">Kavya Bhalodi</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#education" class="nav-link">Education</a>
+                <a href="index.html#skills" class="nav-link">Skills</a>
+                <a href="index.html#projects" class="nav-link">Projects</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+                <button class="toggle-button" onclick="toggleMode()">
+                    <i class="fas fa-moon" id="mode-icon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Hero Section -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>My Blog</h1>
+            <p>Thoughts, insights, and experiences in technology and learning</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts Section -->
+    <section class="section">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h2 class="blog-title">My Journey at IIIT Hyderabad</h2>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> December 2024</span>
+                            <span><i class="fas fa-clock"></i> 5 min read</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            Reflecting on my experience as a Computer Science Engineering student at IIIT Hyderabad. 
+                            From the challenging coursework to the amazing learning opportunities, here's what I've 
+                            discovered so far in my academic journey.
+                        </p>
+                        <div class="blog-tags">
+                            <span class="blog-tag">Education</span>
+                            <span class="blog-tag">IIIT Hyderabad</span>
+                            <span class="blog-tag">Student Life</span>
+                        </div>
+                        <a href="#" class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h2 class="blog-title">Understanding Data Structures: Binary Search Trees</h2>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> November 2024</span>
+                            <span><i class="fas fa-clock"></i> 8 min read</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            A deep dive into binary search trees - one of the fundamental data structures in computer science. 
+                            Learn about implementation, time complexity, and practical applications with examples in C.
+                        </p>
+                        <div class="blog-tags">
+                            <span class="blog-tag">Programming</span>
+                            <span class="blog-tag">Data Structures</span>
+                            <span class="blog-tag">C Language</span>
+                        </div>
+                        <a href="#" class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h2 class="blog-title">Building My First Portfolio Website</h2>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> January 2025</span>
+                            <span><i class="fas fa-clock"></i> 6 min read</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            The process of creating my personal portfolio website from scratch. Exploring modern web 
+                            technologies, responsive design principles, and the importance of having an online presence 
+                            as a developer.
+                        </p>
+                        <div class="blog-tags">
+                            <span class="blog-tag">Web Development</span>
+                            <span class="blog-tag">HTML/CSS</span>
+                            <span class="blog-tag">Portfolio</span>
+                        </div>
+                        <a href="#" class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h2 class="blog-title">Problem Solving: My Approach to Coding Challenges</h2>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> December 2024</span>
+                            <span><i class="fas fa-clock"></i> 7 min read</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            How I approach coding problems and algorithmic challenges. Sharing my thought process, 
+                            strategies for breaking down complex problems, and the importance of consistent practice 
+                            in developing problem-solving skills.
+                        </p>
+                        <div class="blog-tags">
+                            <span class="blog-tag">Algorithms</span>
+                            <span class="blog-tag">Problem Solving</span>
+                            <span class="blog-tag">Learning</span>
+                        </div>
+                        <a href="#" class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h2 class="blog-title">Future Goals and Aspirations in Tech</h2>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> January 2025</span>
+                            <span><i class="fas fa-clock"></i> 4 min read</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            Looking ahead at my career goals and aspirations in the technology field. From software 
+                            development to emerging technologies, here's what excites me about the future of computing 
+                            and my role in it.
+                        </p>
+                        <div class="blog-tags">
+                            <span class="blog-tag">Career</span>
+                            <span class="blog-tag">Technology</span>
+                            <span class="blog-tag">Future Plans</span>
+                        </div>
+                        <a href="#" class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h2 class="blog-title">The Importance of Collaboration in Software Development</h2>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> November 2024</span>
+                            <span><i class="fas fa-clock"></i> 5 min read</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            Exploring the collaborative nature of software development. Why teamwork, communication, 
+                            and shared learning are essential skills for any developer, and how they complement 
+                            technical expertise.
+                        </p>
+                        <div class="blog-tags">
+                            <span class="blog-tag">Teamwork</span>
+                            <span class="blog-tag">Collaboration</span>
+                            <span class="blog-tag">Soft Skills</span>
+                        </div>
+                        <a href="#" class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Kavya Bhalodi. Built with passion for technology.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Portfolio Button -->
+    <a href="index.html" class="back-to-portfolio" title="Back to Portfolio">
+        <i class="fas fa-home"></i>
+    </a>
+
+    <script src="iss.js"></script>
+</body>
+
+</html>
       
       .like-btn {
         background-color: #3498db;

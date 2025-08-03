@@ -2,199 +2,395 @@
 <html lang="en">
 
 <head>
-    <link rel="stylesheet" href="iss.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment 1</title>
+    <title>Kavya Bhalodi - Portfolio</title>
+    <link rel="stylesheet" href="iss.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<style>
 
-
-
-.navbar {
-    background-color: #34495e; 
-    color: #ecf0f1; 
-    padding: 10px; 
-    display: flex;
-    flex-wrap: wrap;
-
-    justify-content: center;
-    align-items: center;
-    position: fixed;
-    width: 100%;
-    height: auto;
-    
-}
-
-
-.navbar ,a ,#e{
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    align-content: center;
-    text-decoration: none;
-    color: #0c6091; 
-    font-size: 40px;
-    padding: 10px;
-    transition: color 1s ease,font-size 1s ease;
-}
-
-.navbar a:hover ,#e:hover {
-    color: #3498db;
-    font-size: 50px;
-
-}
-
-
-
-.toggle-button {
-    cursor: pointer;
-    background-color: #3498db; 
-    color: #ecf0f1;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    font-size: 16px;
-}
-
-.toggle-button:hover {
-    background-color: #2980b9;
-}
-@media only screen and (max-width: 600px) {
-
-    body {
-        font-size: 24px;
-    }
-    
-    .navbar {
-        display: flex;
-        flex-wrap: wrap;
-    
-        text-align: center;
-        
-        padding: 10px; 
-        position: static;
-    }
-
-    .navbar a {
-        
-        width: 100%;
-        justify-content: center;
-        align-items: center;
-        align-content: center;
-        text-align: center; 
-        margin-bottom: 10px; 
-    }
-
-    #Your_Profile_Image {
-        width: 90%; 
-        height: 90%;
-    }
-
-   
-}
-
-</style>
-
-<body style="font-size: 40px;">
-
-    <div  class="navbar" >
-        <a id="aa" href="#div1">About</a>
-        <a id="a" href="#Education background section">Education</a>
-        <a id="b" href="#Achievements section">Achievements</a>
-        <a id="c" href="#Skills section">Skills</a>
-        <a id="d" href="iss2.html" target="_blank">Blog</a>
-        <div id="e" class="toggle-container">
-            <button class="toggle-button" onclick="toggleMode()"><u>Toggle Mode</u></button>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-text">Kavya Bhalodi</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="toggle-button" onclick="toggleMode()">
+                    <i class="fas fa-moon" id="mode-icon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </div>
-        <a id="f" href="#contacts">Contact</a>
-    </div>
+    </nav>
 
-
-
-    <p> <br>
-        <hr>
-        <br><br>
-    </p>
-    <div style="margin-top: 40px;">
-        <img  id="Your_Profile_Image" src="profile.png" alt="photo" height="300px" width="300px " style="border-radius: 50%;" >
-    </div>
-        <p
-            style="font-family: Georgia, 'Times New Roman', Times, serif;font-size: 40px; font-style: oblique; ">
-            <br> Kavya Bhalodi <br>
-            College:IIITH <br>
-            Course:B.Tech <br>
-            Branch:CSE <br>
-            Age:18 <br> <br>
-        </p>
-
-    <h1 id="Education background section"><i>Education Section</i></h1>
-    <p>
-        <hr>
-        Education is the cornerstone of personal and societal development, serving as the key to unlocking 
-        doors of opportunity for individuals. It goes beyond the mere accumulation of facts, acting as a compass 
-        that guides individuals through the vast landscape of knowledge and shapes their perspectives. A 
-        well-rounded education is not limited to textbooks but involves the cultivation of critical thinking, 
-        creativity, and a lifelong passion for learning. The classroom, in this context, becomes a canvas where
-         educators paint the brushstrokes of inspiration, fostering curiosity and igniting the flame of 
-         intellectual curiosity in the hearts and minds of students.Education is a bridge between the present 
-         and the future, equipping individuals with the skills and knowledge needed to adapt, innovate, and 
-         thrive in an ever-changing world. It is also a powerful catalyst for social change, breaking down
-          barriers, fostering inclusivity, and promoting understanding among diverse communities. As we 
-          invest in education, we invest in the collective intellect, committing to creating a world where
-           every individual has the chance to shine and contribute to the tapestry of human achievement, thus 
-           building a brighter and more prosperous future.
-    </p>
-    <h1 id="Achievements section"><i>Achievements Section</i></h1>
-    <p>
-        <hr>    
-        Achievements are the tangible results of determination, hard work, and dedication. They serve as 
-        markers of personal and collective progress, reflecting the culmination of effort and resilience. 
-        Each achievement is a testament to an individual's or a community's ability to overcome challenges,
-         learn from experiences, and continuously strive for excellence. Whether it be academic accomplishments,
-          professional milestones, or personal triumphs, achievements signify the realization of goals and 
-          aspirations. They inspire confidence, foster a sense of pride, and contribute to the development 
-          of character. Moreover, achievements are not only about individual success but also about the collective
-           triumphs that build stronger communities and societies. Celebrating achievements encourages a culture 
-           of growth, innovation, and the pursuit of one's full potential, shaping a future where continuous 
-           progress becomes a hallmark of human endeavor.
-    </p>
-    <h1 id="Skills section"><i>Skills Section</i></h1>
-    <p>
-        <hr>
-      
-      
-Skills are the versatile tools that individuals wield to navigate the challenges of life and contribute 
-meaningfully to society. They encompass a wide range of abilities, from technical proficiencies to 
-interpersonal finesse, forming the building blocks of personal and professional success. Acquiring 
-and honing skills is an ongoing process that empowers individuals to adapt to changing circumstances and 
-seize opportunities. Technical skills, such as coding or language proficiency, provide the expertise needed 
-for specialized tasks, while soft skills like communication and teamwork facilitate effective collaboration
- and interpersonal relationships. The diverse array of skills collectively shapes a person's competency and
-  versatility, enhancing their capacity to innovate and problem-solve. Furthermore, skills are not static; 
-  they evolve with learning and experience, reflecting a commitment to continuous improvement. In a rapidly 
-  changing world, the cultivation and application of skills are vital, serving as a dynamic foundation for 
-  personal growth, career advancement, and the collective progress of communities.
-
-
-
-
-
-    </p>
-    <p ><br><br><br></p>
-    <h1 id="contacts">Contacts</h1>
-<hr>
-<div id="con">
-    <a href="https://github.com/Kavya-bhalodi" target="_blank" style="float: left; "><img style="height: 10vh; width:10vh; margin-right:30px"
-           src="github.png"
-            alt="github"> </a>
-            <a href="https://www.instagram.com/kavya_bhalodi__?igsh=bTM4YXRiNGR2Y3gw" style="float: left; "><img style="height: 10vh; width:10vh; margin-right:30px"  src="instagram.png" alt="insta" style="height:20vh;width:20vh;"></a>
-
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm Kavya Bhalodi
+                </h1>
+                <p class="hero-subtitle">Computer Science Engineering Student at IIIT Hyderabad</p>
+                <p class="hero-description">
+                    Passionate about technology, innovation, and solving complex problems through code.
+                    Currently pursuing B.Tech in CSE and exploring the fascinating world of software development.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="KAVYA_BHALODI_2023101031_2025.pdf" class="btn btn-secondary" target="_blank">
+                        <i class="fas fa-download"></i> Resume
+                    </a>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <a href="bst.c"> code for binary search tree</a>
-    <script src="iss.js">
-    </script>
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a dedicated Computer Science Engineering student at IIIT Hyderabad, passionate about 
+                        technology and its potential to transform the world. At 20 years old, I'm eager to learn, 
+                        grow, and contribute to innovative solutions in the field of technology.
+                    </p>
+                    <p>
+                        My journey in computer science has been driven by curiosity and a desire to understand 
+                        how technology can solve real-world problems. I enjoy working on challenging projects 
+                        that push my boundaries and help me develop both technical and problem-solving skills.
+                    </p>
+                    <div class="quick-facts">
+                        <div class="fact">
+                            <i class="fas fa-university"></i>
+                            <span><strong>College:</strong> IIIT Hyderabad</span>
+                        </div>
+                        <div class="fact">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span><strong>Course:</strong> B.Tech in Computer Science Engineering</span>
+                        </div>
+                        <div class="fact">
+                            <i class="fas fa-calendar"></i>
+                            <span><strong>Age:</strong> 20 years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Computer Science Engineering</h3>
+                        <h4>IIIT Hyderabad</h4>
+                        <span class="timeline-date">2023 - Present</span>
+                        <p>Currently pursuing Bachelor of Technology in Computer Science Engineering. 
+                           Focusing on core computer science subjects, programming, algorithms, and software development.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Higher Secondary Education (12th)</h3>
+                        <h4>B.H. Rathod Secondary and Higher Secondary School</h4>
+                        <span class="timeline-date">2021 - 2023</span>
+                        <p>Completed higher secondary education with focus on Science stream (Physics, Chemistry, Mathematics).</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Secondary Education (10th)</h3>
+                        <h4>B.H. Rathod Secondary and Higher Secondary School</h4>
+                        <span class="timeline-date">2020 - 2021</span>
+                        <p>Completed secondary education with strong foundation in core subjects including Mathematics and Science.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Frameworks</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Core Concepts</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">OOP</span>
+                        <span class="skill-tag">Database Design</span>
+                        <span class="skill-tag">Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Network File System</h3>
+                    <p>Designed and deployed a distributed NFS with dedicated naming and storage servers using TCP sockets. 
+                       Handled concurrent read/write operations across multiple networked machines with LRU caching and fault tolerance.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">C</span>
+                        <span class="tech-tag">TCP Sockets</span>
+                        <span class="tech-tag">POSIX Threads</span>
+                        <span class="tech-tag">LRU Caching</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavya-bhalodi/Network-File-System" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-terminal"></i>
+                    </div>
+                    <h3>C-Shell</h3>
+                    <p>Implemented a fully functional Unix shell in C, supporting 15+ commands including cd, ls, grep, 
+                       with I/O redirection, pipes, and job control using signal handling and Linux system calls.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">C</span>
+                        <span class="tech-tag">Linux System Calls</span>
+                        <span class="tech-tag">POSIX Signals</span>
+                        <span class="tech-tag">Bash</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavya-bhalodi/C-Shell" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3>Slide-Show Maker & Photo Viewer</h3>
+                    <p>Produced a web-based slideshow generator with image/audio uploads, custom durations, and transition styles. 
+                       Integrated secure user authentication with session tracking and admin dashboard.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">HTML/CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">OpenCV</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavya-bhalodi/Andromeda" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3>Hospital Database</h3>
+                    <p>Designed and normalized a MySQL database for hospital operations with 10+ interconnected entities. 
+                       Optimized 25+ SQL queries using indexing and joins, achieving <100ms average response time.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">ER Modeling</span>
+                        <span class="tech-tag">SQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavya-bhalodi/Hospital-Database" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Buy-Sell@IIITH</h3>
+                    <p>Built a full-stack MERN marketplace for 100+ users with secure endpoints and JWT-based login. 
+                       Optimized product discovery by 40% via advanced filtering and implemented OTP-verified checkout.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Express.js</span>
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">JWT</span>
+                        <span class="tech-tag">bcrypt</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavya-bhalodi/BUY-SELL-IIITH" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>YADA - Yet Another Diet Assistant</h3>
+                    <p>CLI-based diet tracker that logs and analyzes calorie intake using profile-specific metrics. 
+                       Employed Strategy and Command design patterns with JSON-based storage for 200+ user logs.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">C++</span>
+                        <span class="tech-tag">OOP</span>
+                        <span class="tech-tag">Design Patterns</span>
+                        <span class="tech-tag">JSON</span>
+                        <span class="tech-tag">CLI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavya-bhalodi/Diet-Manager" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section" id="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Interests</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>JEE Mains (2023)</h3>
+                    <p>Achieved All India Rank 1010 in Joint Entrance Examination Mains, demonstrating strong performance in engineering entrance examination.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>JEE Advanced (2023)</h3>
+                    <p>Secured All India Rank 1554 in Joint Entrance Examination Advanced, qualifying for admission to prestigious IITs and IIIT Hyderabad.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>KVPY (2021)</h3>
+                    <p>Achieved All India Rank 286 in Kishore Vaigyanik Protsahan Yojana, recognizing excellence in science and research aptitude.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>NTSE (2020)</h3>
+                    <p>Qualified for the second round of National Talent Search Examination, demonstrating academic excellence and logical reasoning skills.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Programming Enthusiast</h3>
+                    <p>Actively learning and implementing various programming concepts, data structures, and software engineering principles.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Problem Solver</h3>
+                    <p>Passionate about solving complex problems through innovative technological solutions and system design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p>I'm always open to discussing new opportunities, collaborations, or just having a chat about technology. 
+                       Feel free to reach out if you'd like to connect!</p>
+                </div>
+                <div class="contact-links">
+                    <a href="https://github.com/Kavya-bhalodi" class="contact-link" target="_blank">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/kavya-bhalodi-203bb635b/" class="contact-link" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:kavyabhalodi575@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Kavya Bhalodi. Built with passion for technology.</p>
+        </div>
+    </footer>
+
+    <script src="iss.js"></script>
 </body>
 
 </html>
